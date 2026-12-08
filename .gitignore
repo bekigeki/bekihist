@@ -2,7 +2,8 @@ inst/doc
 /doc/
 /dev/
 /tests/
-/data-raw/
+/data-raw/*
+!data-raw/build_data.r
 /tmp/
 /Meta/
 .Rproj.user/

@@ -343,6 +343,47 @@
       colnames = c("Nr","KME_GE","S20_s","BPT_m","SLJ_cm","OLB_s",
                    "Star_s","Run_m_1", "Run_Abbruch", "Anmerkungen")
     )
+  ),
+  `2026_27` = list(
+    School_year = "2026_27",
+    extra_cols    = c(Erhebungswelle = "10"),
+    join_col = ".row",
+    school = list(
+      sheet = 1,
+      range = "C3:F12",
+      cells = list(
+        Schulnummer          = c(row = 2, col = 1),
+        Version_Eingabemaske = c(row = 1, col = 4),
+        Klassenname          = c(row = 3, col = 1),
+        Klassenstaerke       = c(row = 4, col = 1),
+        Klassenstufenstaerke = c(row = 5, col = 1), 
+        Testdatum_Jahr       = c(row = 6, col = 3),
+        Testdatum_Monat      = c(row = 6, col = 2),
+        Testdatum_Tag        = c(row = 6, col = 1),
+        Schulname            = c(row = 7, col = 1),
+        Postleitzahl         = c(row = 9, col = 1), 
+        Schulort             = c(row = 10, col = 1)
+      )   
+    ),
+    profile = list(
+      sheet   = 2,
+      range = "A11:N167",
+      colnames = c("Nr","Geschlecht",
+                   "Geburtsdatum_Tag","Geburtsdatum_Monat","Geburtsdatum_Jahr",
+                   "Groesse_cm", "Masse_kg",
+                   "Schulsport_AG",
+                   "Vereinsmitglied", "Verein_1","Verein_2","Verein_3",
+                   "Verein_Woche", "Verein_Jahr"
+                   # "Wie oft in der Woche wird die Sportart durchschnittlich betrieben (inkl. Wettkämpfe/Ligaspiele)?"
+                   # Seit wann ist das Kind in einem Sportverein?
+                   )
+    ),
+    tests = list(
+      sheet   = 3,
+      range   = "A11:J167",
+      colnames = c("Nr","KME_GE","S20_s","BPT_m","SLJ_cm","OLB_s",
+                   "Star_s","Run_m_1", "Run_Abbruch", "Anmerkungen")
+    )
   )
 )
 

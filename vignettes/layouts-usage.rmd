@@ -211,6 +211,15 @@ str(read_sheets_in_file(
   layout = get_layout("2025_26")))
 ``` 
 
+## Beispiel 2026
+```{r 2026, eval=FALSE}
+get_layout("2026_27")
+
+str(read_sheets_in_file(
+  file = system.file("data", "2026_27", "2026-B1.xlsx", package = "bekihist"), 
+  layout = get_layout("2026_27")))
+``` 
+
 
 
 

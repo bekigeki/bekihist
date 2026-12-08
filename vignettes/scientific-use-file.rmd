@@ -15,7 +15,7 @@ knitr::opts_chunk$set(
 ```
 
 ```{r setup}
-devtools::load_all("~/cloud-erfurt/EWF-bekigeki/bekihist")
+devtools::load_all(".")
 
 #library(bekihist)
 library(dplyr)
@@ -54,7 +54,7 @@ compare_raw_and_tidy_data_filenames(
 ```{r loop, eval=FALSE}
 
 # Rohdaten-Ordner waehlen
-school_years <- as.integer(2017:2025)
+school_years <- as.integer(2017:2026)
 school_years <- paste0(school_years, "_", gsub("^20", "", school_years + 1))
 school_years
 
@@ -78,7 +78,7 @@ for (school_year in school_years) {
 
 ```
 
-# Schuljahre verbinden und minimale filtern
+# Schuljahre verbinden
 
 ```{r cohort-bind, eval=FALSE}
 # Wähle die Spalten aus, in denen geprüft werden soll, ob mindestens ein gültiger Wert
